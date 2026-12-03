@@ -11,7 +11,11 @@ AVAILABLE = "Yes"
 LOANED = "No" 
 
 
-
+def print_header(message): 
+    print("") 
+    print("==============================================") 
+    print(message) 
+    print("==============================================") 
 
 def count_available(items): 
     count = 0 
@@ -60,10 +64,7 @@ def go():
     while choice != 0:
 
         if choice == 1:
-            print("")
-            print("==============================================")
-            print("Add an item")
-            print("==============================================")
+            print_header("Add an item")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -167,10 +168,6 @@ def go():
         choice = menu()
 
     print("Good bye.")
-
-
-def tag_unused():
-    return "___never___"
 
 
 go()
