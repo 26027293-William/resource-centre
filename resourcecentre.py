@@ -1,6 +1,17 @@
+
 # ============================================================
 # Resource Centre System
 # ============================================================
+
+MENU_MIN = 0 
+MENU_MAX = 5 
+TYPE_CAMERA = 1 
+TYPE_LAPTOP = 2 
+AVAILABLE = "Yes" 
+LOANED = "No" 
+
+
+
 
 def count_available(items): 
     count = 0 
